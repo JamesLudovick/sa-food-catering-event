@@ -219,7 +219,7 @@ export function App() {
 
       <Footer onNavigate={navigateTo} onStartBooking={handleStartBooking} />
 
-      {currentPage !== 'staff' && (
+      {currentPage !== 'staff' && currentPage !== 'booking' && (
         <a
           href={whatsappUrl}
           target="_blank"

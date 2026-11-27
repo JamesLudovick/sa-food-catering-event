@@ -17,7 +17,7 @@ export function Footer({ onNavigate, onStartBooking }: FooterProps) {
     <footer className="footer">
       <div className="container">
         <div className="footer-grid">
-          <div>
+          <div className="footer-col-full">
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <span className="brand-mark" aria-hidden="true">
                 SA
@@ -94,7 +94,7 @@ export function Footer({ onNavigate, onStartBooking }: FooterProps) {
             </ul>
           </div>
 
-          <div>
+          <div className="footer-col-full">
             <h4>Moshi, Kilimanjaro Office</h4>
             <ul className="footer-links" style={{ color: 'var(--text-inverse-muted)', fontSize: '0.89rem' }}>
               <li style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>

@@ -168,7 +168,7 @@ export function TrackBookingPage({
               <input
                 type="text"
                 aria-label="Enter booking reference number"
-                placeholder="Enter reference code (e.g. SA-2026-1042)"
+                placeholder="e.g. SA-2026-1042"
                 value={referenceInput}
                 onChange={(e) => setReferenceInput(e.target.value)}
                 style={{

@@ -44,7 +44,7 @@ export function Navbar({
           </span>
           <span className="brand-text">
             <span className="brand-name">{BRAND.name}</span>
-            <span className="brand-sub">{BRAND.shortLocation} · Concept to Execution</span>
+            <span className="brand-sub">{BRAND.shortLocation}</span>
           </span>
         </button>
 

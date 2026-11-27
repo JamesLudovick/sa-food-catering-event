@@ -50,8 +50,8 @@ export function HomePage({
         <div className="container hero-content">
           <div>
             <div className="hero-pill">
-              <MapPin size={14} />
-              {BRAND.location} · Catering &amp; Event Management
+              <MapPin size={13} />
+              <span>{BRAND.location}</span>
             </div>
             <h1 className="hero-title">{BRAND.name}</h1>
             <p className="hero-tagline">{BRAND.tagline}</p>

@@ -272,7 +272,7 @@ export function BookingPage({
             customized quotation first or initiate a deposit-confirmed event booking.
           </p>
 
-          <div className="routes-grid">
+          <div className="routes-grid booking-header-routes">
             {BOOKING_ROUTES.map((item) => {
               const isA = item.id === 'quotation';
               const active = route === item.id;
@@ -604,13 +604,32 @@ export function BookingPage({
                 </div>
               </div>
 
+              <div className="mobile-estimate-banner" aria-live="polite">
+                <div>
+                  <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--gold-light)', display: 'block' }}>
+                    Indicative Estimate ({guestCount || 0} guests)
+                  </span>
+                  <strong style={{ fontFamily: 'var(--font-serif)', fontSize: '1.35rem', color: '#ffffff' }}>
+                    {formatTzs(indicativeEstimateTzs)}
+                  </strong>
+                  <span style={{ fontSize: '0.75rem', color: 'var(--text-inverse-muted)', marginLeft: 8 }}>
+                    {formatUsdApprox(indicativeEstimateTzs)}
+                  </span>
+                </div>
+                {route === 'deposit' && (
+                  <div style={{ fontSize: '0.74rem', color: 'var(--gold-light)', marginTop: 4 }}>
+                    Typical 30% deposit after quote approval: <strong>{formatTzs(indicativeDepositTzs)}</strong>
+                  </div>
+                )}
+              </div>
+
               <div
                 style={{
-                  marginTop: 26,
+                  marginTop: 22,
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
-                  gap: 16,
+                  gap: 14,
                   flexWrap: 'wrap',
                 }}
               >
